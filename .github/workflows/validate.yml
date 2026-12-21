@@ -1,0 +1,14 @@
+name: Validate
+on: [push, pull_request]
+jobs:
+  epubcheck:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - run: pip install standardebooks
+      - name: Build and run epubcheck
+        run: se build --check --output-dir out .
