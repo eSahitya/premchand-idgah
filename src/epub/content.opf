@@ -1,33 +1,25 @@
 <?xml version="1.0" encoding="utf-8"?>
 <package xmlns="http://www.idpf.org/2007/opf" dir="ltr" prefix="rdf: http://www.w3.org/1999/02/22-rdf-syntax-ns#" unique-identifier="uid" version="3.0" xml:lang="hi">
 	<metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
-		<dc:identifier id="uid">https://standardebooks.org/ebooks/premchand/idgah</dc:identifier>
+		<dc:identifier id="uid">https://esahitya.org/ebooks/premchand/idgah</dc:identifier>
 		<dc:date>2026-12-20T00:00:00Z</dc:date>
 		<meta property="dcterms:modified">2026-12-20T00:00:00Z</meta>
-		<dc:rights>The source text and artwork in this ebook are believed to be in the United States public domain; that is, they are believed to be free of copyright restrictions in the United States. They may still be copyrighted in other countries, so users located outside of the United States must check their local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).</dc:rights>
+		<dc:rights>The source text in this ebook is believed to be in the public domain, as its author, Premchand, died in 1936. Copyright laws differ around the world, so please check your local laws before using this ebook. The creators of, and contributors to, this ebook dedicate their contributions to the worldwide public domain via the terms in the [CC0 1.0 Universal Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/).</dc:rights>
 		<meta property="rdf:type">http://schema.org/Book</meta>
-		<dc:publisher id="publisher">Standard Ebooks</dc:publisher>
-		<meta property="file-as" refines="#publisher">Standard Ebooks</meta>
-		<link href="https://standardebooks.org/" refines="#publisher" rel="schema:url"/>
+		<dc:publisher id="publisher">eSahitya</dc:publisher>
+		<meta property="file-as" refines="#publisher">eSahitya</meta>
+		<link href="https://esahitya.org/" refines="#publisher" rel="schema:url"/>
 		<meta property="role" refines="#publisher" scheme="marc:relators">bkd</meta>
 		<meta property="role" refines="#publisher" scheme="marc:relators">mdc</meta>
 		<meta property="role" refines="#publisher" scheme="marc:relators">pbl</meta>
-		<dc:contributor id="type-designer">The League of Moveable Type</dc:contributor>
-		<meta property="file-as" refines="#type-designer">League of Moveable Type, The</meta>
-		<link href="https://www.theleagueofmoveabletype.com/" refines="#type-designer" rel="schema:url"/>
-		<meta property="role" refines="#type-designer" scheme="marc:relators">tyd</meta>
-		<meta id="conformance-statement" property="dcterms:conformsTo">EPUB Accessibility 1.1 - WCAG 2.2 Level AA</meta>
-		<meta property="a11y:certifiedBy" refines="#conformance-statement">Standard Ebooks</meta>
 		<meta property="schema:accessMode">textual</meta>
 		<meta property="schema:accessModeSufficient">textual</meta>
-		<meta property="schema:accessibilityFeature">alternativeText</meta>
 		<meta property="schema:accessibilityFeature">displayTransformability</meta>
 		<meta property="schema:accessibilityFeature">readingOrder</meta>
 		<meta property="schema:accessibilityFeature">structuralNavigation</meta>
 		<meta property="schema:accessibilityFeature">tableOfContents</meta>
 		<meta property="schema:accessibilityFeature">unlocked</meta>
 		<meta property="schema:accessibilityHazard">none</meta>
-		<meta property="schema:accessibilitySummary">This publication conforms to WCAG 2.2 Level AA.</meta>
 		<dc:title id="title">ईदगाह</dc:title>
 		<meta property="file-as" refines="#title">Idgah</meta>
 		<dc:subject id="subject-1">Short stories</dc:subject>
@@ -48,12 +40,12 @@
 		<meta property="file-as" refines="#author">Premchand</meta>
 		<meta property="schema:alternateName" refines="#author">Dhanpat Rai Srivastava</meta>
 		<meta property="role" refines="#author" scheme="marc:relators">aut</meta>
-		<dc:contributor id="transcriber-3">Distributed Proofreaders</dc:contributor>
-		<meta property="file-as" refines="#transcriber-3">Distributed Proofreaders</meta>
-		<link href="https://www.pgdp.net/" refines="#transcriber-3" rel="schema:url"/>
-		<meta property="role" refines="#transcriber-3" scheme="marc:relators">trc</meta>
-		<dc:contributor id="producer-1">Hindi Ebooks PoC</dc:contributor>
-		<meta property="file-as" refines="#producer-1">Hindi Ebooks PoC</meta>
+		<dc:contributor id="transcriber-1">Hindi Wikisource contributors</dc:contributor>
+		<meta property="file-as" refines="#transcriber-1">Hindi Wikisource contributors</meta>
+		<link href="https://hi.wikisource.org/" refines="#transcriber-1" rel="schema:url"/>
+		<meta property="role" refines="#transcriber-1" scheme="marc:relators">trc</meta>
+		<dc:contributor id="producer-1">eSahitya</dc:contributor>
+		<meta property="file-as" refines="#producer-1">eSahitya</meta>
 		<meta property="role" refines="#producer-1" scheme="marc:relators">bkp</meta>
 	</metadata>
 	<manifest>
@@ -61,12 +53,10 @@
 		<item href="css/local.css" id="local.css" media-type="text/css"/>
 		<item href="css/se.css" id="se.css" media-type="text/css"/>
 		<item href="images/cover.svg" id="cover.svg" media-type="image/svg+xml" properties="cover-image"/>
-		<item href="images/logo.svg" id="logo.svg" media-type="image/svg+xml"/>
-		<item href="images/titlepage.svg" id="titlepage.svg" media-type="image/svg+xml"/>
 		<item href="text/chapter-1.xhtml" id="chapter-1.xhtml" media-type="application/xhtml+xml"/>
-		<item href="text/colophon.xhtml" id="colophon.xhtml" media-type="application/xhtml+xml" properties="svg"/>
-		<item href="text/imprint.xhtml" id="imprint.xhtml" media-type="application/xhtml+xml" properties="svg"/>
-		<item href="text/titlepage.xhtml" id="titlepage.xhtml" media-type="application/xhtml+xml" properties="svg"/>
+		<item href="text/colophon.xhtml" id="colophon.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/imprint.xhtml" id="imprint.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/titlepage.xhtml" id="titlepage.xhtml" media-type="application/xhtml+xml"/>
 		<item href="text/uncopyright.xhtml" id="uncopyright.xhtml" media-type="application/xhtml+xml"/>
 		<item href="toc.xhtml" id="toc.xhtml" media-type="application/xhtml+xml" properties="nav"/>
 	</manifest>
