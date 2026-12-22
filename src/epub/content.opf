@@ -26,11 +26,11 @@
 				<meta property="schema:genre">Fiction</meta>
 		<meta property="schema:abstract">A boy named Hamid spends his Eid money on a pair of tongs for his grandmother.</meta>
 		<dc:description>
-			A boy named Hamid spends his Eid money on a pair of tongs for his grandmother.
+			&lt;p&gt;A boy named Hamid spends his Eid money on a pair of tongs for his grandmother.&lt;/p&gt;
 		</dc:description>
 		<dc:language>hi</dc:language>
-		<dc:source>https://hi.wikisource.org/wiki/प्रेमचंद_की_सर्वश्रेष्ठ_कहानियां/ईदगाह</dc:source>
-		<dc:source>https://hi.wikisource.org/wiki/चित्र:प्रेमचंद_की_सर्वश्रेष्ठ_कहानियां.djvu</dc:source>
+		<dc:source>https://hi.wikisource.org/wiki/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%AE%E0%A4%9A%E0%A4%82%E0%A4%A6_%E0%A4%95%E0%A5%80_%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B7%E0%A5%8D%E0%A4%A0_%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%82/%E0%A4%88%E0%A4%A6%E0%A4%97%E0%A4%BE%E0%A4%B9</dc:source>
+		<dc:source>https://hi.wikisource.org/wiki/%E0%A4%9A%E0%A4%BF%E0%A4%A4%E0%A5%8D%E0%A4%B0:%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%AE%E0%A4%9A%E0%A4%82%E0%A4%A6_%E0%A4%95%E0%A5%80_%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B7%E0%A5%8D%E0%A4%A0_%E0%A4%95%E0%A4%B9%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%82.djvu</dc:source>
 		<meta property="schema:wordCount">4865</meta>
 		<meta property="schema:educationalLevel">80</meta>
 		<meta id="vcs-repository" property="schema:workExample">schema:workExample</meta>
