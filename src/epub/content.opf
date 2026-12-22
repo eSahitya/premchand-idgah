@@ -22,6 +22,7 @@
 		<meta property="schema:accessibilityHazard">none</meta>
 		<dc:title id="title">ईदगाह</dc:title>
 		<meta property="file-as" refines="#title">Idgah</meta>
+		<meta property="dcterms:alternative" refines="#title">Idgah</meta>
 		<dc:subject id="subject-1">Short stories</dc:subject>
 				<meta property="schema:genre">Fiction</meta>
 		<meta property="schema:abstract">A boy named Hamid spends his Eid money on a pair of tongs for his grandmother.</meta>
